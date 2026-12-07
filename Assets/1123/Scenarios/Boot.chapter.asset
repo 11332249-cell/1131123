@@ -57,6 +57,14 @@ MonoBehaviour:
       - 2
       - 
       - c5f103fe70445ac50b5b52db1b813130.png
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - Icon/01
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -73,12 +81,20 @@ MonoBehaviour:
       - 2
       - 
       - c5f103fe70445ac50b5b52db1b813135.png
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - Icon/02
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     name: Assets/1123/Scenarios/1123.xls:Character
     type: 1
-    textLength: 254
+    textLength: 268
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 1605efe125de0b9439355ea2f9adafda, type: 3}
   - rows:
@@ -134,9 +150,24 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 3
+      debugIndex: 3
+      strings:
+      - Event01
+      - Sprite
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - Event/tom
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/1123/Scenarios/1123.xls:Texture
     type: 1
-    textLength: 148
+    textLength: 170
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 1605efe125de0b9439355ea2f9adafda, type: 3}
   - rows:
@@ -379,9 +410,19 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - bgm01
+      - bgm01
+      - Bgm
+      - bgm01.mp3
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/1123/Scenarios/1123.xls:Sound
     type: 1
-    textLength: 37
+    textLength: 59
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 1605efe125de0b9439355ea2f9adafda, type: 3}
   - rows:
