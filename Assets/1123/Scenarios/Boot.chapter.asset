@@ -165,9 +165,24 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 4
+      debugIndex: 4
+      strings:
+      - CG01
+      - Event
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - cg
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/1123/Scenarios/1123.xls:Texture
     type: 1
-    textLength: 170
+    textLength: 181
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 1605efe125de0b9439355ea2f9adafda, type: 3}
   - rows:
